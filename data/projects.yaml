@@ -6,9 +6,12 @@
 #   tags         optional short labels
 #   docs         optional documentation URL, e.g. https://skaygin.github.io/<repo>/
 
-- name: arduino-shell
-  repo: https://github.com/skaygin/arduino-shell
+- name: min-shell
+  repo: https://github.com/skaygin/min-shell
   description: >-
-    A small footprint, feature rich library for Arduino compatible boards
-    that gives firmware a command line interface, easily and reliably.
-  tags: [Arduino, CLI]
+    MinShell is a small command shell library for Arduino firmware: write one
+    function per command, and it reads lines from Serial or any Stream, parses
+    typed arguments and answers in a fixed format. One command adds about
+    1.4 KB of flash and 121 bytes of RAM on an Uno. Runs on AVR and ESP32.
+  tags: [Arduino, CLI, ESP32, PlatformIO]
+  docs: https://skaygin.github.io/min-shell/
