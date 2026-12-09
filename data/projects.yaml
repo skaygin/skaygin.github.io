@@ -9,9 +9,8 @@
 - name: min-shell
   repo: https://github.com/skaygin/min-shell
   description: >-
-    MinShell is a small command shell library for Arduino firmware: write one
-    function per command, and it reads lines from Serial or any Stream, parses
-    typed arguments and answers in a fixed format. One command adds about
-    1.4 KB of flash and 121 bytes of RAM on an Uno. Runs on AVR and ESP32.
+    A small command shell library for Arduino firmware: write one function per
+    command, and MinShell reads, parses and answers commands over Serial or any
+    Stream. Runs on AVR and ESP32 boards.
   tags: [Arduino, CLI, ESP32, PlatformIO]
   docs: https://skaygin.github.io/min-shell/

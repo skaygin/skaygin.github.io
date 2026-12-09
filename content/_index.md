@@ -2,4 +2,4 @@
 title: Open source projects
 ---
 
-Projects I have published as open source. Each one links to its repository on GitHub.
+A selection of my open source projects. The rest of my code is on [GitHub](https://github.com/skaygin).
