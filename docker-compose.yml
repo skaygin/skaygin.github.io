@@ -1,20 +1,18 @@
-version: '3'
+# Local Hugo, pinned to the same version as HUGO_VERSION in .github/workflows/deploy.yml.
+# To upgrade: change the image tag here and HUGO_VERSION in the workflow together.
+#
+#   docker compose up                    preview server, http://localhost:1313/
+#   docker compose run --rm hugo build   production build into public/
 
 services:
-  jekyll:
-    container_name: opensource
-    # image: ruby:2.7.4
-    build:
-      context: .
-      args:
-        - RUBY_VERSION=2.7.4
-        - JEKYLL_VERSION=3.9.3
-    command: sh -c "bundle install && bundle exec jekyll serve --watch --force_polling --verbose --host=0.0.0.0"
-    stdin_open: true
-    tty: true
+  hugo:
+    image: ghcr.io/gohugoio/hugo:v0.171.0
+    # The image defaults to a non-root user, which cannot rewrite existing
+    # files on a Windows bind mount (build lock, public/, resources/).
+    user: root
+    # The image runs "hugo" followed by the command below.
+    command: server --bind 0.0.0.0 --poll 700ms
     ports:
-      - 4000:4000
+      - 1313:1313
     volumes:
-      - .:/srv/jekyll
-    environment:
-      - RUN_LOCAL=1
+      - .:/project

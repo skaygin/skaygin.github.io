@@ -1,2 +1,18 @@
 # skaygin.github.io
-My selected open source projects are listed here.
+
+Source of <https://skaygin.github.io>, a short list of my open source projects.
+Built with [Hugo](https://gohugo.io/) and published to GitHub Pages by the
+workflow in `.github/workflows/deploy.yml` on every push to `main`.
+
+## Add a project
+
+Add an entry to `data/projects.yaml`. The fields are described at the top of that file.
+
+## Preview locally
+
+```sh
+docker compose up
+```
+
+Then open <http://localhost:1313/>. The Hugo version is pinned in
+`docker-compose.yml` and in the workflow; change both together.

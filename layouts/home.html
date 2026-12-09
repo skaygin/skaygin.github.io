@@ -1,0 +1,24 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<div class="prose">{{ .Content }}</div>
+<ul class="projects">
+  {{- range hugo.Data.projects }}
+  <li class="project">
+    <h2><a href="{{ .repo }}">{{ .name }}</a></h2>
+    <p>{{ .description }}</p>
+    <div class="project-meta">
+      {{- with .tags }}
+      <ul class="tags" aria-label="Tags">
+        {{- range . }}
+        <li>{{ . }}</li>
+        {{- end }}
+      </ul>
+      {{- end }}
+      {{- with .docs }}
+      <a href="{{ . }}">Documentation</a>
+      {{- end }}
+    </div>
+  </li>
+  {{- end }}
+</ul>
+{{ end }}

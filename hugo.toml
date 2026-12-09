@@ -1,0 +1,22 @@
+baseURL = "https://skaygin.github.io/"
+locale = "en"
+title = "Serkan KAYGIN's open source projects"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "rss"]
+
+[params]
+  author = "Serkan KAYGIN"
+  description = "Selected open source projects by Serkan KAYGIN."
+  github = "https://github.com/skaygin"
+  website = "https://serkankaygin.com/"
+  blog = "https://blog.serkankaygin.com/"
+
+[[menus.main]]
+  name = "Projects"
+  pageRef = "/"
+  weight = 10
+
+[[menus.main]]
+  name = "About"
+  pageRef = "/about"
+  weight = 20

@@ -1,0 +1,14 @@
+# One entry per project, shown on the home page in this order.
+#
+#   name         shown as the card title
+#   repo         repository URL (the card title links here)
+#   description  one or two sentences
+#   tags         optional short labels
+#   docs         optional documentation URL, e.g. https://skaygin.github.io/<repo>/
+
+- name: arduino-shell
+  repo: https://github.com/skaygin/arduino-shell
+  description: >-
+    A small footprint, feature rich library for Arduino compatible boards
+    that gives firmware a command line interface, easily and reliably.
+  tags: [Arduino, CLI]
